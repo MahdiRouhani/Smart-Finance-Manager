@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local application data
+data/data.json
+
+# Generated exports
+exports/
+
+# Local application data
+data/data.json
+
+# Generated exports
+exports/
+
+# Generated transaction data
+data/transactions.csv
